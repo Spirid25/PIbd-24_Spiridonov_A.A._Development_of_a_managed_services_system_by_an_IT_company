@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TaskTrecker")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+02837e3c43949823f4c0ea1fb71ae48cfe1ff6da")]
 [assembly: System.Reflection.AssemblyProductAttribute("TaskTrecker")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TaskTrecker")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

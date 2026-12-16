@@ -12,11 +12,11 @@
       }
     ],
     "additionalProbingPaths": [
-      "C:\\Users\\DickMaster\\.dotnet\\store\\|arch|\\|tfm|",
-      "C:\\Users\\DickMaster\\.nuget\\packages",
-      "D:\\code\\VS Shared\\NuGetPackages"
+      "C:\\Users\\alexunder\\.dotnet\\store\\|arch|\\|tfm|",
+      "C:\\Users\\alexunder\\.nuget\\packages"
     ],
     "configProperties": {
+      "System.Reflection.NullabilityInfoContext.IsSupported": true,
       "CSWINRT_USE_WINDOWS_UI_XAML_PROJECTIONS": false,
       "Microsoft.NETCore.DotNetHostPolicy.SetAppPaths": true
     }

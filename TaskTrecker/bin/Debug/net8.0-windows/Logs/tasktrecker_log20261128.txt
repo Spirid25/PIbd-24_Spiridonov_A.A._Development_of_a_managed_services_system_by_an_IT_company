@@ -1,0 +1,566 @@
+2026-11-28 07:04:49.101 +04:00 [INF] Добавление услуги
+2026-11-28 07:04:49.143 +04:00 [DBG] Объект: {"Id":0,"Price":100.0,"Category":1}
+2026-11-28 07:04:49.256 +04:00 [ERR] Ошибка добавления
+Npgsql.PostgresException (0x80004005): 3D000: ���� ������ "TaskTrecker" �� ����������
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.Internal.NpgsqlConnector.<Open>g__OpenCore|214_1(NpgsqlConnector conn, SslMode sslMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.PoolingDataSource.OpenNewConnector(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.PoolingDataSource.<Get>g__RentAsync|33_0(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.<Open>g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.Open()
+   at Dapper.SqlMapper.ExecuteCommand(IDbConnection cnn, CommandDefinition& command, Action`2 paramReader) in /_/Dapper/SqlMapper.cs:line 3030
+   at Dapper.SqlMapper.ExecuteImpl(IDbConnection cnn, CommandDefinition& command) in /_/Dapper/SqlMapper.cs:line 710
+   at Dapper.SqlMapper.Execute(IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 581
+   at TaskTrecker.Repositories.Implementations.ServiceRepository.Add(Service client) in C:\Mac\Home\Documents\Work\OTP\TaskTrecker\TaskTrecker\Repositories\Implementations\ServiceRepository.cs:line 52
+  Exception data:
+    Severity: �����
+    SqlState: 3D000
+    MessageText: ���� ������ "TaskTrecker" �� ����������
+    File: postinit.c
+    Line: 1034
+    Routine: InitPostgres
+2026-11-28 07:23:22.593 +04:00 [INF] Добавление услуги
+2026-11-28 07:23:22.637 +04:00 [DBG] Объект: {"Id":0,"Price":100.0,"Category":1}
+2026-11-28 07:23:22.749 +04:00 [ERR] Ошибка добавления
+Npgsql.PostgresException (0x80004005): 3D000: ���� ������ "TaskTrecker" �� ����������
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.Internal.NpgsqlConnector.<Open>g__OpenCore|214_1(NpgsqlConnector conn, SslMode sslMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.PoolingDataSource.OpenNewConnector(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.PoolingDataSource.<Get>g__RentAsync|33_0(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.<Open>g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.Open()
+   at Dapper.SqlMapper.ExecuteCommand(IDbConnection cnn, CommandDefinition& command, Action`2 paramReader) in /_/Dapper/SqlMapper.cs:line 3030
+   at Dapper.SqlMapper.ExecuteImpl(IDbConnection cnn, CommandDefinition& command) in /_/Dapper/SqlMapper.cs:line 710
+   at Dapper.SqlMapper.Execute(IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 581
+   at TaskTrecker.Repositories.Implementations.ServiceRepository.Add(Service client) in C:\Mac\Home\Documents\Work\OTP\TaskTrecker\TaskTrecker\Repositories\Implementations\ServiceRepository.cs:line 52
+  Exception data:
+    Severity: �����
+    SqlState: 3D000
+    MessageText: ���� ������ "TaskTrecker" �� ����������
+    File: postinit.c
+    Line: 1034
+    Routine: InitPostgres
+2026-11-28 07:27:53.145 +04:00 [INF] Добавление услуги
+2026-11-28 07:27:53.181 +04:00 [DBG] Объект: {"Id":0,"Price":100.0,"Category":1}
+2026-11-28 07:27:53.339 +04:00 [ERR] Ошибка добавления
+Npgsql.PostgresException (0x80004005): 42P01: отношение "services" не существует
+
+POSITION: 13
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult()
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteNonQuery(Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteNonQuery()
+   at Dapper.SqlMapper.ExecuteCommand(IDbConnection cnn, CommandDefinition& command, Action`2 paramReader) in /_/Dapper/SqlMapper.cs:line 3031
+   at Dapper.SqlMapper.ExecuteImpl(IDbConnection cnn, CommandDefinition& command) in /_/Dapper/SqlMapper.cs:line 710
+   at Dapper.SqlMapper.Execute(IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 581
+   at TaskTrecker.Repositories.Implementations.ServiceRepository.Add(Service client) in C:\Mac\Home\Documents\Work\OTP\TaskTrecker\TaskTrecker\Repositories\Implementations\ServiceRepository.cs:line 52
+  Exception data:
+    Severity: ОШИБКА
+    SqlState: 42P01
+    MessageText: отношение "services" не существует
+    Position: 13
+    File: parse_relation.c
+    Line: 1452
+    Routine: parserOpenTable
+2026-11-28 07:31:00.391 +04:00 [INF] Добавление услуги
+2026-11-28 07:31:00.397 +04:00 [DBG] Объект: {"Id":0,"Price":100.0,"Category":1}
+2026-11-28 07:31:00.407 +04:00 [ERR] Ошибка добавления
+Npgsql.PostgresException (0x80004005): 42P01: отношение "services" не существует
+
+POSITION: 13
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult()
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteNonQuery(Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteNonQuery()
+   at Dapper.SqlMapper.ExecuteCommand(IDbConnection cnn, CommandDefinition& command, Action`2 paramReader) in /_/Dapper/SqlMapper.cs:line 3031
+   at Dapper.SqlMapper.ExecuteImpl(IDbConnection cnn, CommandDefinition& command) in /_/Dapper/SqlMapper.cs:line 710
+   at Dapper.SqlMapper.Execute(IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 581
+   at TaskTrecker.Repositories.Implementations.ServiceRepository.Add(Service client) in C:\Mac\Home\Documents\Work\OTP\TaskTrecker\TaskTrecker\Repositories\Implementations\ServiceRepository.cs:line 52
+  Exception data:
+    Severity: ОШИБКА
+    SqlState: 42P01
+    MessageText: отношение "services" не существует
+    Position: 13
+    File: parse_relation.c
+    Line: 1452
+    Routine: parserOpenTable
+2026-11-28 07:31:17.180 +04:00 [INF] Добавление услуги
+2026-11-28 07:31:17.215 +04:00 [DBG] Объект: {"Id":0,"Price":100.0,"Category":2}
+2026-11-28 07:31:17.332 +04:00 [ERR] Ошибка добавления
+Npgsql.PostgresException (0x80004005): 42P01: отношение "services" не существует
+
+POSITION: 13
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult()
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteNonQuery(Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteNonQuery()
+   at Dapper.SqlMapper.ExecuteCommand(IDbConnection cnn, CommandDefinition& command, Action`2 paramReader) in /_/Dapper/SqlMapper.cs:line 3031
+   at Dapper.SqlMapper.ExecuteImpl(IDbConnection cnn, CommandDefinition& command) in /_/Dapper/SqlMapper.cs:line 710
+   at Dapper.SqlMapper.Execute(IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 581
+   at TaskTrecker.Repositories.Implementations.ServiceRepository.Add(Service client) in C:\Mac\Home\Documents\Work\OTP\TaskTrecker\TaskTrecker\Repositories\Implementations\ServiceRepository.cs:line 52
+  Exception data:
+    Severity: ОШИБКА
+    SqlState: 42P01
+    MessageText: отношение "services" не существует
+    Position: 13
+    File: parse_relation.c
+    Line: 1452
+    Routine: parserOpenTable
+2026-11-28 07:34:21.497 +04:00 [INF] Добавление услуги
+2026-11-28 07:34:21.532 +04:00 [DBG] Объект: {"Id":0,"Price":100.0,"Category":1}
+2026-11-28 07:34:21.652 +04:00 [ERR] Ошибка добавления
+Npgsql.PostgresException (0x80004005): 42P01: отношение "services" не существует
+
+POSITION: 13
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult()
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteNonQuery(Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteNonQuery()
+   at Dapper.SqlMapper.ExecuteCommand(IDbConnection cnn, CommandDefinition& command, Action`2 paramReader) in /_/Dapper/SqlMapper.cs:line 3031
+   at Dapper.SqlMapper.ExecuteImpl(IDbConnection cnn, CommandDefinition& command) in /_/Dapper/SqlMapper.cs:line 710
+   at Dapper.SqlMapper.Execute(IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 581
+   at TaskTrecker.Repositories.Implementations.ServiceRepository.Add(Service client) in C:\Mac\Home\Documents\Work\OTP\TaskTrecker\TaskTrecker\Repositories\Implementations\ServiceRepository.cs:line 52
+  Exception data:
+    Severity: ОШИБКА
+    SqlState: 42P01
+    MessageText: отношение "services" не существует
+    Position: 13
+    File: parse_relation.c
+    Line: 1452
+    Routine: parserOpenTable
+2026-11-28 07:41:41.154 +04:00 [INF] Добавление услуги
+2026-11-28 07:41:41.189 +04:00 [DBG] Объект: {"Id":0,"Price":100.0,"Category":1}
+2026-11-28 07:41:41.322 +04:00 [INF] Получение всех услуг
+2026-11-28 07:41:41.339 +04:00 [DBG] Получено: [{"Id":1,"Price":100.00,"Category":1}]
+2026-11-28 07:41:47.555 +04:00 [INF] Добавление услуги
+2026-11-28 07:41:47.556 +04:00 [DBG] Объект: {"Id":0,"Price":100.0,"Category":0}
+2026-11-28 07:41:47.563 +04:00 [INF] Получение всех услуг
+2026-11-28 07:41:47.564 +04:00 [DBG] Получено: [{"Id":1,"Price":100.00,"Category":1},{"Id":2,"Price":100.00,"Category":0}]
+2026-11-28 07:42:08.206 +04:00 [INF] Добавление услуги
+2026-11-28 07:42:08.206 +04:00 [DBG] Объект: {"Id":0,"Price":100.0,"Category":0}
+2026-11-28 07:42:08.212 +04:00 [INF] Получение всех услуг
+2026-11-28 07:42:08.213 +04:00 [DBG] Получено: [{"Id":1,"Price":100.00,"Category":1},{"Id":2,"Price":100.00,"Category":0},{"Id":3,"Price":100.00,"Category":0}]
+2026-11-28 07:51:50.716 +04:00 [INF] Добавление услуги
+2026-11-28 07:51:50.749 +04:00 [DBG] Объект: {"Id":0,"Price":6234.0,"Category":1}
+2026-11-28 07:51:50.899 +04:00 [INF] Получение всех услуг
+2026-11-28 07:51:50.911 +04:00 [DBG] Получено: [{"Id":1,"Price":100.00,"Category":1},{"Id":2,"Price":100.00,"Category":0},{"Id":3,"Price":100.00,"Category":0},{"Id":4,"Price":6234.00,"Category":1}]
+2026-11-28 07:51:56.909 +04:00 [INF] Получение услуги 3
+2026-11-28 07:52:01.387 +04:00 [INF] Обновление услуги
+2026-11-28 07:52:01.392 +04:00 [ERR] Ошибка обновления
+Npgsql.PostgresException (0x80004005): 42703: столбец "ccategory" не существует
+
+POSITION: 45
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult()
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteNonQuery(Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteNonQuery()
+   at Dapper.SqlMapper.ExecuteCommand(IDbConnection cnn, CommandDefinition& command, Action`2 paramReader) in /_/Dapper/SqlMapper.cs:line 3031
+   at Dapper.SqlMapper.ExecuteImpl(IDbConnection cnn, CommandDefinition& command) in /_/Dapper/SqlMapper.cs:line 710
+   at Dapper.SqlMapper.Execute(IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 581
+   at TaskTrecker.Repositories.Implementations.ServiceRepository.Update(Service client) in C:\Mac\Home\Documents\Work\OTP\TaskTrecker\TaskTrecker\Repositories\Implementations\ServiceRepository.cs:line 64
+  Exception data:
+    Severity: ОШИБКА
+    SqlState: 42703
+    MessageText: столбец "ccategory" не существует
+    Hint: Возможно, предполагалась ссылка на столбец "services.category".
+    Position: 45
+    File: parse_relation.c
+    Line: 3732
+    Routine: errorMissingColumn
+2026-11-28 07:54:26.403 +04:00 [INF] Получение всех работников
+2026-11-28 07:54:26.560 +04:00 [DBG] Получено: []
+2026-11-28 07:54:31.504 +04:00 [INF] Добавление работника
+2026-11-28 07:54:31.509 +04:00 [DBG] Объект: {"Id":0,"FirstName":"2524","LastName":"34543"}
+2026-11-28 07:54:31.535 +04:00 [INF] Получение всех работников
+2026-11-28 07:54:31.538 +04:00 [DBG] Получено: [{"Id":1,"FirstName":"2524","LastName":"34543"}]
+2026-11-28 07:54:37.321 +04:00 [INF] Получение работника 1
+2026-11-28 07:54:41.175 +04:00 [INF] Обновление работника
+2026-11-28 07:54:41.183 +04:00 [INF] Получение всех работников
+2026-11-28 07:54:41.184 +04:00 [DBG] Получено: [{"Id":1,"FirstName":"2524","LastName":"ytuh"}]
+2026-11-28 07:54:56.971 +04:00 [INF] Добавление услуги
+2026-11-28 07:54:56.972 +04:00 [DBG] Объект: {"Id":0,"Price":35.0,"Category":0}
+2026-11-28 07:54:56.981 +04:00 [INF] Получение всех услуг
+2026-11-28 07:54:56.984 +04:00 [DBG] Получено: [{"Id":1,"Price":100.00,"Category":1},{"Id":2,"Price":100.00,"Category":0},{"Id":3,"Price":100.00,"Category":0},{"Id":4,"Price":6234.00,"Category":1},{"Id":5,"Price":35.00,"Category":0}]
+2026-11-28 07:55:00.821 +04:00 [INF] Получение услуги 5
+2026-11-28 07:55:03.454 +04:00 [INF] Обновление услуги
+2026-11-28 07:55:03.459 +04:00 [ERR] Ошибка обновления
+Npgsql.PostgresException (0x80004005): 42703: столбец "ccategory" не существует
+
+POSITION: 45
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult()
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteNonQuery(Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteNonQuery()
+   at Dapper.SqlMapper.ExecuteCommand(IDbConnection cnn, CommandDefinition& command, Action`2 paramReader) in /_/Dapper/SqlMapper.cs:line 3031
+   at Dapper.SqlMapper.ExecuteImpl(IDbConnection cnn, CommandDefinition& command) in /_/Dapper/SqlMapper.cs:line 710
+   at Dapper.SqlMapper.Execute(IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 581
+   at TaskTrecker.Repositories.Implementations.ServiceRepository.Update(Service client) in C:\Mac\Home\Documents\Work\OTP\TaskTrecker\TaskTrecker\Repositories\Implementations\ServiceRepository.cs:line 64
+  Exception data:
+    Severity: ОШИБКА
+    SqlState: 42703
+    MessageText: столбец "ccategory" не существует
+    Hint: Возможно, предполагалась ссылка на столбец "services.category".
+    Position: 45
+    File: parse_relation.c
+    Line: 3732
+    Routine: errorMissingColumn
+2026-11-28 07:58:06.970 +04:00 [INF] Обновление услуги
+2026-11-28 07:58:06.979 +04:00 [ERR] Ошибка обновления
+Npgsql.PostgresException (0x80004005): 42703: столбец "ccategory" не существует
+
+POSITION: 45
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult()
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteNonQuery(Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteNonQuery()
+   at Dapper.SqlMapper.ExecuteCommand(IDbConnection cnn, CommandDefinition& command, Action`2 paramReader) in /_/Dapper/SqlMapper.cs:line 3031
+   at Dapper.SqlMapper.ExecuteImpl(IDbConnection cnn, CommandDefinition& command) in /_/Dapper/SqlMapper.cs:line 710
+   at Dapper.SqlMapper.Execute(IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 581
+   at TaskTrecker.Repositories.Implementations.ServiceRepository.Update(Service client) in C:\Mac\Home\Documents\Work\OTP\TaskTrecker\TaskTrecker\Repositories\Implementations\ServiceRepository.cs:line 64
+  Exception data:
+    Severity: ОШИБКА
+    SqlState: 42703
+    MessageText: столбец "ccategory" не существует
+    Hint: Возможно, предполагалась ссылка на столбец "services.category".
+    Position: 45
+    File: parse_relation.c
+    Line: 3732
+    Routine: errorMissingColumn
+2026-11-28 07:58:25.697 +04:00 [INF] Получение всех работников
+2026-11-28 07:58:25.863 +04:00 [DBG] Получено: [{"Id":1,"FirstName":"2524","LastName":"ytuh"}]
+2026-11-28 07:58:37.653 +04:00 [INF] Добавление услуги
+2026-11-28 07:58:37.655 +04:00 [DBG] Объект: {"Id":0,"Price":3.0,"Category":0}
+2026-11-28 07:58:37.672 +04:00 [INF] Получение всех услуг
+2026-11-28 07:58:37.675 +04:00 [DBG] Получено: [{"Id":1,"Price":100.00,"Category":1},{"Id":2,"Price":100.00,"Category":0},{"Id":3,"Price":100.00,"Category":0},{"Id":4,"Price":6234.00,"Category":1},{"Id":5,"Price":35.00,"Category":0},{"Id":6,"Price":3.00,"Category":0}]
+2026-11-28 07:58:41.505 +04:00 [INF] Получение услуги 3
+2026-11-28 07:58:44.086 +04:00 [INF] Обновление услуги
+2026-11-28 07:58:44.093 +04:00 [INF] Получение всех услуг
+2026-11-28 07:58:44.093 +04:00 [DBG] Получено: [{"Id":1,"Price":100.00,"Category":1},{"Id":2,"Price":100.00,"Category":0},{"Id":4,"Price":6234.00,"Category":1},{"Id":5,"Price":35.00,"Category":0},{"Id":6,"Price":3.00,"Category":0},{"Id":3,"Price":100.00,"Category":2}]
+2026-11-28 07:58:51.054 +04:00 [INF] Получение услуги 6
+2026-11-28 07:58:56.103 +04:00 [INF] Обновление услуги
+2026-11-28 07:58:56.110 +04:00 [INF] Получение всех услуг
+2026-11-28 07:58:56.110 +04:00 [DBG] Получено: [{"Id":1,"Price":100.00,"Category":1},{"Id":2,"Price":100.00,"Category":0},{"Id":4,"Price":6234.00,"Category":1},{"Id":5,"Price":35.00,"Category":0},{"Id":3,"Price":100.00,"Category":2},{"Id":6,"Price":37.00,"Category":4}]
+2026-11-28 07:59:05.106 +04:00 [INF] Удаление услуги 2
+2026-11-28 07:59:05.108 +04:00 [INF] Получение всех услуг
+2026-11-28 07:59:05.109 +04:00 [DBG] Получено: [{"Id":1,"Price":100.00,"Category":1},{"Id":4,"Price":6234.00,"Category":1},{"Id":5,"Price":35.00,"Category":0},{"Id":3,"Price":100.00,"Category":2},{"Id":6,"Price":37.00,"Category":4}]
+2026-11-28 07:59:11.641 +04:00 [INF] Получение всех работников
+2026-11-28 07:59:11.642 +04:00 [DBG] Получено: [{"Id":1,"FirstName":"2524","LastName":"ytuh"}]
+2026-11-28 07:59:14.876 +04:00 [INF] Получение всех клиентов
+2026-11-28 07:59:14.879 +04:00 [DBG] Получено: []
+2026-11-28 07:59:29.703 +04:00 [INF] Добавление клиента
+2026-11-28 07:59:29.703 +04:00 [DBG] Объект: {"Id":0,"Name":"петр","Inn":"525457536626"}
+2026-11-28 07:59:29.710 +04:00 [INF] Получение всех клиентов
+2026-11-28 07:59:29.711 +04:00 [DBG] Получено: [{"Id":1,"Name":"петр","Inn":"525457536626"}]
+2026-11-28 07:59:35.825 +04:00 [INF] Получение клиента 1
+2026-11-28 07:59:45.136 +04:00 [INF] Обновление клиента
+2026-11-28 07:59:45.143 +04:00 [INF] Получение всех клиентов
+2026-11-28 07:59:45.144 +04:00 [DBG] Получено: [{"Id":1,"Name":"Иван","Inn":"525457536626"}]
+2026-11-28 07:59:51.610 +04:00 [INF] Получение всех клиентов
+2026-11-28 07:59:51.610 +04:00 [DBG] Получено: [{"Id":1,"Name":"Иван","Inn":"525457536626"}]
+2026-11-28 07:59:51.617 +04:00 [INF] Получение всех работников
+2026-11-28 07:59:51.618 +04:00 [DBG] Получено: [{"Id":1,"FirstName":"2524","LastName":"ytuh"}]
+2026-11-28 07:59:58.653 +04:00 [INF] Добавление договора
+2026-11-28 07:59:58.654 +04:00 [DBG] Объект: {"Id":0,"ClientId":1,"EmployeeId":1,"Status":3}
+2026-11-28 07:59:58.665 +04:00 [INF] Получение всех договоров
+2026-11-28 08:02:04.578 +04:00 [INF] Получение всех клиентов
+2026-11-28 08:02:08.717 +04:00 [ERR] Ошибка чтения
+Npgsql.NpgsqlException (0x80004005): Failed to connect to 127.0.0.1:5432
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at Npgsql.Internal.NpgsqlConnector.Connect(NpgsqlTimeout timeout)
+   at Npgsql.Internal.NpgsqlConnector.Connect(NpgsqlTimeout timeout)
+   at Npgsql.Internal.NpgsqlConnector.RawOpen(SslMode sslMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.<Open>g__OpenCore|214_1(NpgsqlConnector conn, SslMode sslMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.PoolingDataSource.OpenNewConnector(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.PoolingDataSource.<Get>g__RentAsync|33_0(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.<Open>g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.Open()
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1237
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 869
+   at TaskTrecker.Repositories.Implementations.ClientRepository.GetAll() in C:\Mac\Home\Documents\Work\OTP\TaskTrecker\TaskTrecker\Repositories\Implementations\ClientRepository.cs:line 27
+2026-11-28 08:02:15.073 +04:00 [INF] Добавление клиента
+2026-11-28 08:02:15.117 +04:00 [DBG] Объект: {"Id":0,"Name":"32","Inn":"543r"}
+2026-11-28 08:02:19.218 +04:00 [ERR] Ошибка добавления
+Npgsql.NpgsqlException (0x80004005): Failed to connect to 127.0.0.1:5432
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at Npgsql.Internal.NpgsqlConnector.Connect(NpgsqlTimeout timeout)
+   at Npgsql.Internal.NpgsqlConnector.Connect(NpgsqlTimeout timeout)
+   at Npgsql.Internal.NpgsqlConnector.RawOpen(SslMode sslMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.<Open>g__OpenCore|214_1(NpgsqlConnector conn, SslMode sslMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.PoolingDataSource.OpenNewConnector(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.PoolingDataSource.<Get>g__RentAsync|33_0(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.<Open>g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.Open()
+   at Dapper.SqlMapper.ExecuteCommand(IDbConnection cnn, CommandDefinition& command, Action`2 paramReader) in /_/Dapper/SqlMapper.cs:line 3030
+   at Dapper.SqlMapper.ExecuteImpl(IDbConnection cnn, CommandDefinition& command) in /_/Dapper/SqlMapper.cs:line 710
+   at Dapper.SqlMapper.Execute(IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 581
+   at TaskTrecker.Repositories.Implementations.ClientRepository.Add(Client client) in C:\Mac\Home\Documents\Work\OTP\TaskTrecker\TaskTrecker\Repositories\Implementations\ClientRepository.cs:line 52
+2026-11-28 08:02:22.010 +04:00 [INF] Добавление клиента
+2026-11-28 08:02:22.011 +04:00 [DBG] Объект: {"Id":0,"Name":"32","Inn":"543r"}
+2026-11-28 08:02:26.066 +04:00 [ERR] Ошибка добавления
+Npgsql.NpgsqlException (0x80004005): Failed to connect to 127.0.0.1:5432
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at Npgsql.Internal.NpgsqlConnector.Connect(NpgsqlTimeout timeout)
+   at Npgsql.Internal.NpgsqlConnector.Connect(NpgsqlTimeout timeout)
+   at Npgsql.Internal.NpgsqlConnector.RawOpen(SslMode sslMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.<Open>g__OpenCore|214_1(NpgsqlConnector conn, SslMode sslMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.PoolingDataSource.OpenNewConnector(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.PoolingDataSource.<Get>g__RentAsync|33_0(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.<Open>g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.Open()
+   at Dapper.SqlMapper.ExecuteCommand(IDbConnection cnn, CommandDefinition& command, Action`2 paramReader) in /_/Dapper/SqlMapper.cs:line 3030
+   at Dapper.SqlMapper.ExecuteImpl(IDbConnection cnn, CommandDefinition& command) in /_/Dapper/SqlMapper.cs:line 710
+   at Dapper.SqlMapper.Execute(IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 581
+   at TaskTrecker.Repositories.Implementations.ClientRepository.Add(Client client) in C:\Mac\Home\Documents\Work\OTP\TaskTrecker\TaskTrecker\Repositories\Implementations\ClientRepository.cs:line 52
+2026-11-28 08:02:30.872 +04:00 [INF] Получение всех клиентов
+2026-11-28 08:02:34.955 +04:00 [ERR] Ошибка чтения
+Npgsql.NpgsqlException (0x80004005): Failed to connect to 127.0.0.1:5432
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at Npgsql.Internal.NpgsqlConnector.Connect(NpgsqlTimeout timeout)
+   at Npgsql.Internal.NpgsqlConnector.Connect(NpgsqlTimeout timeout)
+   at Npgsql.Internal.NpgsqlConnector.RawOpen(SslMode sslMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.<Open>g__OpenCore|214_1(NpgsqlConnector conn, SslMode sslMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.PoolingDataSource.OpenNewConnector(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.PoolingDataSource.<Get>g__RentAsync|33_0(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.<Open>g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.Open()
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1237
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 869
+   at TaskTrecker.Repositories.Implementations.ClientRepository.GetAll() in C:\Mac\Home\Documents\Work\OTP\TaskTrecker\TaskTrecker\Repositories\Implementations\ClientRepository.cs:line 27
+2026-11-28 13:53:47.243 +04:00 [INF] Добавление услуги
+2026-11-28 13:53:47.332 +04:00 [DBG] Объект: {"Id":0,"Price":430.0,"Category":2}
+2026-11-28 13:53:47.629 +04:00 [INF] Получение всех услуг
+2026-11-28 13:53:47.654 +04:00 [DBG] Получено: [{"Id":1,"Price":100.00,"Category":1},{"Id":4,"Price":6234.00,"Category":1},{"Id":5,"Price":35.00,"Category":0},{"Id":3,"Price":100.00,"Category":2},{"Id":6,"Price":37.00,"Category":4},{"Id":7,"Price":430.00,"Category":2}]
+2026-11-28 13:53:55.680 +04:00 [INF] Удаление услуги 5
+2026-11-28 13:53:55.690 +04:00 [INF] Получение всех услуг
+2026-11-28 13:53:55.692 +04:00 [DBG] Получено: [{"Id":1,"Price":100.00,"Category":1},{"Id":4,"Price":6234.00,"Category":1},{"Id":3,"Price":100.00,"Category":2},{"Id":6,"Price":37.00,"Category":4},{"Id":7,"Price":430.00,"Category":2}]
+2026-11-28 13:54:01.320 +04:00 [INF] Получение всех работников
+2026-11-28 13:54:01.332 +04:00 [DBG] Получено: [{"Id":1,"FirstName":"2524","LastName":"ytuh"}]
+2026-11-28 13:54:21.359 +04:00 [INF] Добавление работника
+2026-11-28 13:54:21.360 +04:00 [DBG] Объект: {"Id":0,"FirstName":"Петр","LastName":"Иванов"}
+2026-11-28 13:54:21.383 +04:00 [INF] Получение всех работников
+2026-11-28 13:54:21.384 +04:00 [DBG] Получено: [{"Id":1,"FirstName":"2524","LastName":"ytuh"},{"Id":2,"FirstName":"Петр","LastName":"Иванов"}]
+2026-11-28 13:54:33.853 +04:00 [INF] Добавление работника
+2026-11-28 13:54:33.853 +04:00 [DBG] Объект: {"Id":0,"FirstName":"Василий","LastName":"Иваныч"}
+2026-11-28 13:54:33.868 +04:00 [INF] Получение всех работников
+2026-11-28 13:54:33.870 +04:00 [DBG] Получено: [{"Id":1,"FirstName":"2524","LastName":"ytuh"},{"Id":2,"FirstName":"Петр","LastName":"Иванов"},{"Id":3,"FirstName":"Василий","LastName":"Иваныч"}]
+2026-11-28 13:54:39.713 +04:00 [INF] Удаление работника 1
+2026-11-28 13:54:39.744 +04:00 [ERR] Ошибка удаления
+Npgsql.PostgresException (0x80004005): 23503: UPDATE или DELETE в таблице "employees" нарушает ограничение внешнего ключа "contracts_employeeid_fkey" таблицы "contracts"
+
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult()
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteNonQuery(Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteNonQuery()
+   at Dapper.SqlMapper.ExecuteCommand(IDbConnection cnn, CommandDefinition& command, Action`2 paramReader) in /_/Dapper/SqlMapper.cs:line 3031
+   at Dapper.SqlMapper.ExecuteImpl(IDbConnection cnn, CommandDefinition& command) in /_/Dapper/SqlMapper.cs:line 710
+   at Dapper.SqlMapper.Execute(IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 581
+   at TaskTrecker.Repositories.Implementations.EmployeeRepository.Delete(Int32 id) in C:\Mac\Home\Documents\Work\OTP\TaskTrecker\TaskTrecker\Repositories\Implementations\EmployeeRepository.cs:line 76
+  Exception data:
+    Severity: ОШИБКА
+    SqlState: 23503
+    MessageText: UPDATE или DELETE в таблице "employees" нарушает ограничение внешнего ключа "contracts_employeeid_fkey" таблицы "contracts"
+    Detail: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+    SchemaName: public
+    TableName: contracts
+    ConstraintName: contracts_employeeid_fkey
+    File: ri_triggers.c
+    Line: 2624
+    Routine: ri_ReportViolation
+2026-11-28 13:56:13.602 +04:00 [INF] Добавление услуги
+2026-11-28 13:56:13.606 +04:00 [DBG] Объект: {"Id":0,"Price":1.0,"Category":0}
+2026-11-28 13:56:13.623 +04:00 [INF] Получение всех услуг
+2026-11-28 13:56:13.628 +04:00 [DBG] Получено: [{"Id":1,"Price":100.00,"Category":1},{"Id":4,"Price":6234.00,"Category":1},{"Id":3,"Price":100.00,"Category":2},{"Id":6,"Price":37.00,"Category":4},{"Id":7,"Price":430.00,"Category":2},{"Id":8,"Price":1.00,"Category":0}]
+2026-11-28 13:56:19.678 +04:00 [INF] Удаление услуги 8
+2026-11-28 13:56:19.683 +04:00 [INF] Получение всех услуг
+2026-11-28 13:56:19.684 +04:00 [DBG] Получено: [{"Id":1,"Price":100.00,"Category":1},{"Id":4,"Price":6234.00,"Category":1},{"Id":3,"Price":100.00,"Category":2},{"Id":6,"Price":37.00,"Category":4},{"Id":7,"Price":430.00,"Category":2}]
+2026-11-28 13:56:23.466 +04:00 [INF] Получение всех клиентов
+2026-11-28 13:56:23.475 +04:00 [DBG] Получено: [{"Id":1,"Name":"Иван","Inn":"525457536626"}]
+2026-11-28 13:56:23.485 +04:00 [INF] Получение всех работников
+2026-11-28 13:56:23.486 +04:00 [DBG] Получено: [{"Id":1,"FirstName":"2524","LastName":"ytuh"},{"Id":2,"FirstName":"Петр","LastName":"Иванов"},{"Id":3,"FirstName":"Василий","LastName":"Иваныч"}]
+2026-11-28 13:56:24.838 +04:00 [INF] Добавление договора
+2026-11-28 13:56:24.840 +04:00 [DBG] Объект: {"Id":0,"ClientId":1,"EmployeeId":1,"Status":1}
+2026-11-28 13:56:24.863 +04:00 [INF] Получение всех договоров
+2026-11-28 13:56:39.905 +04:00 [INF] Получение всех клиентов
+2026-11-28 13:56:39.907 +04:00 [DBG] Получено: [{"Id":1,"Name":"Иван","Inn":"525457536626"}]
+2026-11-28 13:56:51.270 +04:00 [INF] Добавление клиента
+2026-11-28 13:56:51.270 +04:00 [DBG] Объект: {"Id":0,"Name":"Александр","Inn":"2653867384"}
+2026-11-28 13:56:51.297 +04:00 [INF] Получение всех клиентов
+2026-11-28 13:56:51.298 +04:00 [DBG] Получено: [{"Id":1,"Name":"Иван","Inn":"525457536626"},{"Id":2,"Name":"Александр","Inn":"2653867384"}]
+2026-11-28 13:57:00.702 +04:00 [INF] Добавление клиента
+2026-11-28 13:57:00.702 +04:00 [DBG] Объект: {"Id":0,"Name":"Василий","Inn":"4376355"}
+2026-11-28 13:57:00.719 +04:00 [INF] Получение всех клиентов
+2026-11-28 13:57:00.720 +04:00 [DBG] Получено: [{"Id":1,"Name":"Иван","Inn":"525457536626"},{"Id":2,"Name":"Александр","Inn":"2653867384"},{"Id":3,"Name":"Василий","Inn":"4376355"}]
+2026-11-28 13:57:10.837 +04:00 [INF] Добавление клиента
+2026-11-28 13:57:10.837 +04:00 [DBG] Объект: {"Id":0,"Name":"Леонид","Inn":"74587764573"}
+2026-11-28 13:57:10.850 +04:00 [INF] Получение всех клиентов
+2026-11-28 13:57:10.851 +04:00 [DBG] Получено: [{"Id":1,"Name":"Иван","Inn":"525457536626"},{"Id":2,"Name":"Александр","Inn":"2653867384"},{"Id":3,"Name":"Василий","Inn":"4376355"},{"Id":4,"Name":"Леонид","Inn":"74587764573"}]
+2026-11-28 13:57:18.188 +04:00 [INF] Получение клиента 2
+2026-11-28 13:57:21.335 +04:00 [INF] Обновление клиента
+2026-11-28 13:57:21.350 +04:00 [INF] Получение всех клиентов
+2026-11-28 13:57:21.352 +04:00 [DBG] Получено: [{"Id":1,"Name":"Иван","Inn":"525457536626"},{"Id":3,"Name":"Василий","Inn":"4376355"},{"Id":4,"Name":"Леонид","Inn":"74587764573"},{"Id":2,"Name":"Александр","Inn":"2653867384"}]
+2026-11-28 13:57:24.985 +04:00 [INF] Получение всех клиентов
+2026-11-28 13:57:24.987 +04:00 [DBG] Получено: [{"Id":1,"Name":"Иван","Inn":"525457536626"},{"Id":3,"Name":"Василий","Inn":"4376355"},{"Id":4,"Name":"Леонид","Inn":"74587764573"},{"Id":2,"Name":"Александр","Inn":"2653867384"}]
+2026-11-28 13:57:28.669 +04:00 [INF] Получение всех работников
+2026-11-28 13:57:28.671 +04:00 [DBG] Получено: [{"Id":1,"FirstName":"2524","LastName":"ytuh"},{"Id":2,"FirstName":"Петр","LastName":"Иванов"},{"Id":3,"FirstName":"Василий","LastName":"Иваныч"}]
+2026-11-28 13:57:43.935 +04:00 [INF] Добавление работника
+2026-11-28 13:57:43.935 +04:00 [DBG] Объект: {"Id":0,"FirstName":"Дмитрий","LastName":"Васильев"}
+2026-11-28 13:57:43.949 +04:00 [INF] Получение всех работников
+2026-11-28 13:57:43.951 +04:00 [DBG] Получено: [{"Id":1,"FirstName":"2524","LastName":"ytuh"},{"Id":2,"FirstName":"Петр","LastName":"Иванов"},{"Id":3,"FirstName":"Василий","LastName":"Иваныч"},{"Id":4,"FirstName":"Дмитрий","LastName":"Васильев"}]
+2026-11-28 13:57:50.095 +04:00 [INF] Удаление работника 1
+2026-11-28 13:57:50.102 +04:00 [ERR] Ошибка удаления
+Npgsql.PostgresException (0x80004005): 23503: UPDATE или DELETE в таблице "employees" нарушает ограничение внешнего ключа "contracts_employeeid_fkey" таблицы "contracts"
+
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult()
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteNonQuery(Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteNonQuery()
+   at Dapper.SqlMapper.ExecuteCommand(IDbConnection cnn, CommandDefinition& command, Action`2 paramReader) in /_/Dapper/SqlMapper.cs:line 3031
+   at Dapper.SqlMapper.ExecuteImpl(IDbConnection cnn, CommandDefinition& command) in /_/Dapper/SqlMapper.cs:line 710
+   at Dapper.SqlMapper.Execute(IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 581
+   at TaskTrecker.Repositories.Implementations.EmployeeRepository.Delete(Int32 id) in C:\Mac\Home\Documents\Work\OTP\TaskTrecker\TaskTrecker\Repositories\Implementations\EmployeeRepository.cs:line 76
+  Exception data:
+    Severity: ОШИБКА
+    SqlState: 23503
+    MessageText: UPDATE или DELETE в таблице "employees" нарушает ограничение внешнего ключа "contracts_employeeid_fkey" таблицы "contracts"
+    Detail: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+    SchemaName: public
+    TableName: contracts
+    ConstraintName: contracts_employeeid_fkey
+    File: ri_triggers.c
+    Line: 2624
+    Routine: ri_ReportViolation
+2026-11-28 13:58:33.270 +04:00 [INF] Получение всех работников
+2026-11-28 13:58:33.273 +04:00 [DBG] Получено: [{"Id":1,"FirstName":"2524","LastName":"ytuh"},{"Id":2,"FirstName":"Петр","LastName":"Иванов"},{"Id":3,"FirstName":"Василий","LastName":"Иваныч"},{"Id":4,"FirstName":"Дмитрий","LastName":"Васильев"}]
+2026-11-28 13:58:36.216 +04:00 [INF] Удаление работника 1
+2026-11-28 13:58:36.221 +04:00 [INF] Получение всех работников
+2026-11-28 13:58:36.222 +04:00 [DBG] Получено: [{"Id":2,"FirstName":"Петр","LastName":"Иванов"},{"Id":3,"FirstName":"Василий","LastName":"Иваныч"},{"Id":4,"FirstName":"Дмитрий","LastName":"Васильев"}]
+2026-11-28 13:58:57.620 +04:00 [INF] Добавление работника
+2026-11-28 13:58:57.620 +04:00 [DBG] Объект: {"Id":0,"FirstName":"Григорий","LastName":"Михалыч"}
+2026-11-28 13:58:57.723 +04:00 [INF] Получение всех работников
+2026-11-28 13:58:57.726 +04:00 [DBG] Получено: [{"Id":2,"FirstName":"Петр","LastName":"Иванов"},{"Id":3,"FirstName":"Василий","LastName":"Иваныч"},{"Id":4,"FirstName":"Дмитрий","LastName":"Васильев"},{"Id":5,"FirstName":"Григорий","LastName":"Михалыч"}]
+2026-11-28 13:59:57.297 +04:00 [INF] Добавление услуги
+2026-11-28 13:59:57.298 +04:00 [DBG] Объект: {"Id":0,"Price":4350.0,"Category":4}
+2026-11-28 13:59:57.313 +04:00 [INF] Получение всех услуг
+2026-11-28 13:59:57.317 +04:00 [DBG] Получено: [{"Id":1,"Price":100.00,"Category":1},{"Id":4,"Price":6234.00,"Category":1},{"Id":3,"Price":100.00,"Category":2},{"Id":6,"Price":37.00,"Category":4},{"Id":7,"Price":430.00,"Category":2},{"Id":9,"Price":4350.00,"Category":4}]
+2026-11-28 14:00:02.312 +04:00 [INF] Удаление услуги 3
+2026-11-28 14:00:02.316 +04:00 [INF] Получение всех услуг
+2026-11-28 14:00:02.317 +04:00 [DBG] Получено: [{"Id":1,"Price":100.00,"Category":1},{"Id":4,"Price":6234.00,"Category":1},{"Id":6,"Price":37.00,"Category":4},{"Id":7,"Price":430.00,"Category":2},{"Id":9,"Price":4350.00,"Category":4}]
+2026-11-28 14:00:08.495 +04:00 [INF] Удаление услуги 1
+2026-11-28 14:00:08.507 +04:00 [INF] Получение всех услуг
+2026-11-28 14:00:08.508 +04:00 [DBG] Получено: [{"Id":4,"Price":6234.00,"Category":1},{"Id":6,"Price":37.00,"Category":4},{"Id":7,"Price":430.00,"Category":2},{"Id":9,"Price":4350.00,"Category":4}]
+2026-11-28 14:08:53.452 +04:00 [INF] Получение всех клиентов
+2026-11-28 14:08:53.540 +04:00 [DBG] Получено: [{"Id":1,"Name":"Иван","Inn":"525457536626"},{"Id":3,"Name":"Василий","Inn":"4376355"},{"Id":4,"Name":"Леонид","Inn":"74587764573"},{"Id":2,"Name":"Александр","Inn":"2653867384"}]
+2026-11-28 14:08:56.188 +04:00 [INF] Получение всех работников
+2026-11-28 14:08:56.191 +04:00 [DBG] Получено: [{"Id":2,"FirstName":"Петр","LastName":"Иванов"},{"Id":3,"FirstName":"Василий","LastName":"Иваныч"},{"Id":4,"FirstName":"Дмитрий","LastName":"Васильев"},{"Id":5,"FirstName":"Григорий","LastName":"Михалыч"}]
+2026-11-28 14:11:18.472 +04:00 [INF] Получение всех работников
+2026-11-28 14:11:18.480 +04:00 [DBG] Получено: [{"Id":2,"FirstName":"Петр","LastName":"Иванов"},{"Id":3,"FirstName":"Василий","LastName":"Иваныч"},{"Id":4,"FirstName":"Дмитрий","LastName":"Васильев"},{"Id":5,"FirstName":"Григорий","LastName":"Михалыч"}]
+2026-11-28 14:11:25.353 +04:00 [INF] Получение всех клиентов
+2026-11-28 14:11:25.356 +04:00 [DBG] Получено: [{"Id":1,"Name":"Иван","Inn":"525457536626"},{"Id":3,"Name":"Василий","Inn":"4376355"},{"Id":4,"Name":"Леонид","Inn":"74587764573"},{"Id":2,"Name":"Александр","Inn":"2653867384"}]
+2026-11-28 14:17:52.767 +04:00 [INF] Добавление услуги
+2026-11-28 14:17:52.771 +04:00 [DBG] Объект: {"Id":0,"Price":3240.0,"Category":1}
+2026-11-28 14:17:52.863 +04:00 [INF] Получение всех услуг
+2026-11-28 14:17:52.866 +04:00 [DBG] Получено: [{"Id":4,"Price":6234.00,"Category":1},{"Id":6,"Price":37.00,"Category":4},{"Id":7,"Price":430.00,"Category":2},{"Id":9,"Price":4350.00,"Category":4},{"Id":10,"Price":3240.00,"Category":1}]
+2026-11-28 14:19:22.711 +04:00 [INF] Удаление услуги 7
+2026-11-28 14:19:22.720 +04:00 [INF] Получение всех услуг
+2026-11-28 14:19:22.722 +04:00 [DBG] Получено: [{"Id":4,"Price":6234.00,"Category":1},{"Id":6,"Price":37.00,"Category":4},{"Id":9,"Price":4350.00,"Category":4},{"Id":10,"Price":3240.00,"Category":1}]
+2026-11-28 14:20:01.165 +04:00 [INF] Получение всех работников
+2026-11-28 14:20:01.171 +04:00 [DBG] Получено: [{"Id":2,"FirstName":"Петр","LastName":"Иванов"},{"Id":3,"FirstName":"Василий","LastName":"Иваныч"},{"Id":4,"FirstName":"Дмитрий","LastName":"Васильев"},{"Id":5,"FirstName":"Григорий","LastName":"Михалыч"}]
+2026-11-28 14:20:05.003 +04:00 [INF] Добавление работника
+2026-11-28 14:20:05.003 +04:00 [DBG] Объект: {"Id":0,"FirstName":"gfdhh","LastName":"gfhtjt"}
+2026-11-28 14:20:05.018 +04:00 [INF] Получение всех работников
+2026-11-28 14:20:05.019 +04:00 [DBG] Получено: [{"Id":2,"FirstName":"Петр","LastName":"Иванов"},{"Id":3,"FirstName":"Василий","LastName":"Иваныч"},{"Id":4,"FirstName":"Дмитрий","LastName":"Васильев"},{"Id":5,"FirstName":"Григорий","LastName":"Михалыч"},{"Id":6,"FirstName":"gfdhh","LastName":"gfhtjt"}]
+2026-11-28 14:20:08.480 +04:00 [INF] Получение всех клиентов
+2026-11-28 14:20:08.484 +04:00 [DBG] Получено: [{"Id":1,"Name":"Иван","Inn":"525457536626"},{"Id":3,"Name":"Василий","Inn":"4376355"},{"Id":4,"Name":"Леонид","Inn":"74587764573"},{"Id":2,"Name":"Александр","Inn":"2653867384"}]
+2026-11-28 14:20:12.530 +04:00 [INF] Получение всех клиентов
+2026-11-28 14:20:12.532 +04:00 [DBG] Получено: [{"Id":1,"Name":"Иван","Inn":"525457536626"},{"Id":3,"Name":"Василий","Inn":"4376355"},{"Id":4,"Name":"Леонид","Inn":"74587764573"},{"Id":2,"Name":"Александр","Inn":"2653867384"}]
+2026-11-28 14:20:14.452 +04:00 [INF] Получение клиента 1
+2026-11-28 14:20:21.852 +04:00 [INF] Обновление клиента
+2026-11-28 14:20:21.865 +04:00 [INF] Получение всех клиентов
+2026-11-28 14:20:21.866 +04:00 [DBG] Получено: [{"Id":3,"Name":"Василий","Inn":"4376355"},{"Id":4,"Name":"Леонид","Inn":"74587764573"},{"Id":2,"Name":"Александр","Inn":"2653867384"},{"Id":1,"Name":"Иван","Inn":"666666666666"}]
+2026-11-28 14:20:32.787 +04:00 [INF] Получение всех клиентов
+2026-11-28 14:20:33.097 +04:00 [DBG] Получено: [{"Id":3,"Name":"Василий","Inn":"4376355"},{"Id":4,"Name":"Леонид","Inn":"74587764573"},{"Id":2,"Name":"Александр","Inn":"2653867384"},{"Id":1,"Name":"Иван","Inn":"666666666666"}]
+2026-11-28 14:20:35.751 +04:00 [INF] Получение всех клиентов
+2026-11-28 14:20:35.754 +04:00 [DBG] Получено: [{"Id":3,"Name":"Василий","Inn":"4376355"},{"Id":4,"Name":"Леонид","Inn":"74587764573"},{"Id":2,"Name":"Александр","Inn":"2653867384"},{"Id":1,"Name":"Иван","Inn":"666666666666"}]
+2026-11-28 14:20:38.522 +04:00 [INF] Получение всех работников
+2026-11-28 14:20:38.529 +04:00 [DBG] Получено: [{"Id":2,"FirstName":"Петр","LastName":"Иванов"},{"Id":3,"FirstName":"Василий","LastName":"Иваныч"},{"Id":4,"FirstName":"Дмитрий","LastName":"Васильев"},{"Id":5,"FirstName":"Григорий","LastName":"Михалыч"},{"Id":6,"FirstName":"gfdhh","LastName":"gfhtjt"}]
+2026-11-28 14:20:44.668 +04:00 [INF] Добавление услуги
+2026-11-28 14:20:44.671 +04:00 [DBG] Объект: {"Id":0,"Price":5340.0,"Category":0}
+2026-11-28 14:20:44.712 +04:00 [INF] Получение всех услуг
+2026-11-28 14:20:44.716 +04:00 [DBG] Получено: [{"Id":4,"Price":6234.00,"Category":1},{"Id":6,"Price":37.00,"Category":4},{"Id":9,"Price":4350.00,"Category":4},{"Id":10,"Price":3240.00,"Category":1},{"Id":11,"Price":5340.00,"Category":0}]
+2026-11-28 14:32:21.684 +04:00 [INF] Получение всех клиентов
+2026-11-28 14:32:21.999 +04:00 [DBG] Получено: [{"Id":3,"Name":"Василий","Inn":"4376355"},{"Id":4,"Name":"Леонид","Inn":"74587764573"},{"Id":2,"Name":"Александр","Inn":"2653867384"},{"Id":1,"Name":"Иван","Inn":"666666666666"}]
+2026-11-28 14:32:22.013 +04:00 [INF] Получение всех работников
+2026-11-28 14:32:22.017 +04:00 [DBG] Получено: [{"Id":2,"FirstName":"Петр","LastName":"Иванов"},{"Id":3,"FirstName":"Василий","LastName":"Иваныч"},{"Id":4,"FirstName":"Дмитрий","LastName":"Васильев"},{"Id":5,"FirstName":"Григорий","LastName":"Михалыч"},{"Id":6,"FirstName":"gfdhh","LastName":"gfhtjt"}]
+2026-11-28 14:32:27.387 +04:00 [INF] Добавление договора
+2026-11-28 14:32:27.454 +04:00 [INF] Получение всех договоров
+2026-11-28 14:32:32.839 +04:00 [INF] Получение всех клиентов
+2026-11-28 14:32:32.843 +04:00 [DBG] Получено: [{"Id":3,"Name":"Василий","Inn":"4376355"},{"Id":4,"Name":"Леонид","Inn":"74587764573"},{"Id":2,"Name":"Александр","Inn":"2653867384"},{"Id":1,"Name":"Иван","Inn":"666666666666"}]
+2026-11-28 14:32:32.844 +04:00 [INF] Получение всех работников
+2026-11-28 14:32:32.845 +04:00 [DBG] Получено: [{"Id":2,"FirstName":"Петр","LastName":"Иванов"},{"Id":3,"FirstName":"Василий","LastName":"Иваныч"},{"Id":4,"FirstName":"Дмитрий","LastName":"Васильев"},{"Id":5,"FirstName":"Григорий","LastName":"Михалыч"},{"Id":6,"FirstName":"gfdhh","LastName":"gfhtjt"}]
+2026-11-28 14:32:42.402 +04:00 [INF] Добавление договора
+2026-11-28 14:32:42.416 +04:00 [INF] Получение всех договоров
+2026-11-28 14:59:07.079 +04:00 [INF] Получение всех клиентов
+2026-11-28 14:59:07.382 +04:00 [DBG] Получено: [{"Id":3,"Name":"Василий","Inn":"4376355"},{"Id":4,"Name":"Леонид","Inn":"74587764573"},{"Id":2,"Name":"Александр","Inn":"2653867384"},{"Id":1,"Name":"Иван","Inn":"666666666666"}]
+2026-11-28 14:59:07.396 +04:00 [INF] Получение всех работников
+2026-11-28 14:59:07.401 +04:00 [DBG] Получено: [{"Id":2,"FirstName":"Петр","LastName":"Иванов"},{"Id":3,"FirstName":"Василий","LastName":"Иваныч"},{"Id":4,"FirstName":"Дмитрий","LastName":"Васильев"},{"Id":5,"FirstName":"Григорий","LastName":"Михалыч"},{"Id":6,"FirstName":"gfdhh","LastName":"gfhtjt"}]
+2026-11-28 14:59:16.085 +04:00 [INF] Добавление договора
+2026-11-28 14:59:16.145 +04:00 [INF] Получение всех договоров

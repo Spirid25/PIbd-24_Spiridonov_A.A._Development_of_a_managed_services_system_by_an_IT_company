@@ -97,6 +97,7 @@
             buttonSave.TabIndex = 6;
             buttonSave.Text = "Сохранить";
             buttonSave.UseVisualStyleBackColor = true;
+            buttonSave.Click += buttonSave_Click;
             // 
             // buttonCancel
             // 
@@ -104,8 +105,9 @@
             buttonCancel.Name = "buttonCancel";
             buttonCancel.Size = new Size(75, 23);
             buttonCancel.TabIndex = 7;
-            buttonCancel.Text = "Отменв";
+            buttonCancel.Text = "Отмена";
             buttonCancel.UseVisualStyleBackColor = true;
+            buttonCancel.Click += buttonCancel_Click;
             // 
             // ContractEditForm
             // 
@@ -120,7 +122,7 @@
             Controls.Add(comboBoxStatus);
             Controls.Add(comboBoxEmployee);
             Controls.Add(comboBoxClient);
-            Name = "ContractsEditForm";
+            Name = "ContractEditForm";
             Text = "ContractsEditForm";
             ResumeLayout(false);
             PerformLayout();
