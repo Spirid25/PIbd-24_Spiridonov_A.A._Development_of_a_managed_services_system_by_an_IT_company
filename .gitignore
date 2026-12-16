@@ -1,10 +1,11 @@
+.DS_Store
+.idea/
+.vs/
+*.user
 bin/
 obj/
-.vs/
-.idea/
-.DS_Store
-*.exe
 *.dll
+*.exe
 *.docx
 *.xlsx
 *.pdf
