@@ -40,6 +40,7 @@
             // numericUpDownPrice
             // 
             numericUpDownPrice.Location = new Point(147, 56);
+            numericUpDownPrice.Maximum = new decimal(new int[] { 100000000, 0, 0, 0 });
             numericUpDownPrice.Name = "numericUpDownPrice";
             numericUpDownPrice.Size = new Size(120, 23);
             numericUpDownPrice.TabIndex = 0;
@@ -90,7 +91,7 @@
             buttonCancel.UseVisualStyleBackColor = true;
             buttonCancel.Click += buttonCancel_Click;
             // 
-            // ServicesEditForm
+            // ServiceEditForm
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
@@ -101,7 +102,7 @@
             Controls.Add(label2);
             Controls.Add(label1);
             Controls.Add(numericUpDownPrice);
-            Name = "ServicesEditForm";
+            Name = "ServiceEditForm";
             Text = "ServicesEditForm";
             ((System.ComponentModel.ISupportInitialize)numericUpDownPrice).EndInit();
             ResumeLayout(false);
